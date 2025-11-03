@@ -1,0 +1,30 @@
+<div class="cont">
+
+
+    <form [formGroup]="reactiveform" (ngSubmit)="submitform()">
+        <h2>signup</h2>
+        <br>
+        <input type="text" id="id1" formControlName="firstname" placeholder="firstname">
+        <br><br>
+       
+        <input type="text" id="id2" formControlName="lastname" placeholder="lastname">
+        <br><br>
+       
+           
+           
+       
+            <input type="email" id="id4" formControlName="email" placeholder="email">
+            <div>
+                <span style="color: red;"
+                    *ngIf="reactiveform.get('email').invalid && reactiveform.get('email').touched">this is
+                    invalid email</span>
+            </div>
+            <br>
+            <input type="text" id="id3" formControlName="password" placeholder="password">
+            <br><br>
+            <input type="text" id="id3" formControlName="checkpassword" placeholder="conform password">
+            <br><br>
+            <button style="margin-left: 0px;margin-top: 30px;">register</button> <br><br>or
+           <a href="/login" style="color:yellow;text-decoration: none;">login</a>
+    </form>
+</div>

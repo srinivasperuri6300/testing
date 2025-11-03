@@ -1,0 +1,21 @@
+.cont{
+  
+    display: block;
+    color:white;
+    cursor: pointer;
+    border-radius: 14px;
+    background-color:black;
+    height: 400px;
+    width: 300px;
+ margin-top: 60px;
+ padding: 40px;
+ margin-left:550px ;
+ padding-left: 30px;
+ text-align: center;
+
+
+    
+}
+input.ng-invalid.ng-touched{
+   border: red 3px solid;
+}

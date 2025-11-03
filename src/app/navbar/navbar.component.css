@@ -1,0 +1,35 @@
+.head{
+    background-color: black;
+    color: azure;
+    padding:1px ;
+    text-decoration: none;
+    overflow: auto;
+    width: 100%;
+    display: flexbox;
+    
+}
+
+.navdiv li{
+float:right;
+
+}
+.navdiv ul{
+    list-style: none;
+    line-height: 60px;
+}
+.navdiv ul li a{
+    text-decoration: none;
+    width: 140px;
+    display: block;
+    text-align: center;
+    letter-spacing: 0.5px;
+    color: azure;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+
+
+}
+.navdiv li a:hover{
+    color:grey;
+    opacity: 0.5;
+
+}

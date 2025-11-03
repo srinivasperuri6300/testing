@@ -1,0 +1,23 @@
+.logincss{
+    
+        
+        color:white;
+       border-radius: 13px;
+        background-color:black;
+        height: 300px;
+        width: 300px;
+     margin-top: 70px;
+     padding: 30px;
+    
+     padding-left: 30px;
+     text-align: center;
+     margin-left: 550px;
+     display: flex;
+        
+    }
+    .log{
+        padding:60px;
+    }
+     input.ng-invalid.ng-touched{
+        border: red 3px solid;
+     }

@@ -1,0 +1,18 @@
+<form [formGroup]="loginform">
+<div class="logincss">
+    <div class="log">
+    <h2>login</h2>
+    <br>
+    <input type="email" placeholder="enter email" formControlName="email"><div>
+    <span style="color: red;" *ngIf="loginform.get('email').invalid && loginform.get('email').touched ">invalid email</span>
+</div>
+    
+    <br>
+<input type="text" placeholder="enter password" formControlName="password">
+<br><br>
+<button style="cursor: pointer;" (click)="login()">login</button>
+<br><br>or
+<a href="/register" style="color:yellow;text-decoration: none;">signup</a>
+</div>
+</div>
+</form>
